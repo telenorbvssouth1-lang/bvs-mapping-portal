@@ -99,6 +99,7 @@ const FRANCHISES = {
   SUET5201: "3403111136",
   SUTH5201: "3410871018",
   SZHB1201: "3492928830",
+  UKHI1223: "3453805047",
 };
 
 // Master (team) accounts. Login IDs are matched case-insensitively.
